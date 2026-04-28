@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-page">
+
+<div class="navbar">⚡ Skill Exchange</div>
+
+<div style="display:flex; justify-content:center;">
+    <div class="card">
+        <h2>Add Skill ✨</h2>
+
+        <form method="post">
+            <div class="input-box">
+                <input name="title" required>
+                <label>Skill</label>
+            </div>
+
+            <div class="input-box">
+                <input name="description" required>
+                <label>Description</label>
+            </div>
+
+            <button class="btn">Save</button>
+        </form>
+    </div>
+</div>
+
+</body>
